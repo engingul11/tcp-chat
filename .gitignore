@@ -1,0 +1,31 @@
+# Compiled binaries
+client
+server
+
+# Object and library files
+*.o
+*.obj
+*.so
+*.dll
+*.a
+*.out
+*.exe
+
+# Temporary / backup files
+*~
+*.swp
+*.tmp
+
+# macOS system files
+.DS_Store
+__MACOSX/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Ignore uploaded/downloaded files (keep folders only)
+uploads/*
+!uploads/.gitkeep
+downloads/*
+!downloads/.gitkeep
